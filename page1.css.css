@@ -9,11 +9,13 @@
     margin: 10px;
     padding: 10px;
     justify-content: space-between;
+    align-items: center;
 }
 
 .aba_inicial{
     background-color: rgb(141, 231, 231);
-    width: 60%;
+    width: 59%;
+    margin: 1%;
     border-radius: 40px;
     color: #022179;
 }
@@ -46,4 +48,50 @@
     margin: 10px;
     padding: 10px;
     border-radius: 5px;
+}
+
+.secao_2 {
+    display: flex;
+    width: 99%;
+    margin: 1%;
+}
+
+.esquerda {
+    width: 59%;
+    margin: 1%;
+    background-color: rgb(141, 231, 231);
+    border-radius: 40px;
+    
+    
+}
+
+.direita {
+    width: 39%;
+    margin: 1%;
+    background-color: rgb(141, 231, 231);
+    border-radius: 40px;
+    color: #022179;
+    font-size: 15px;
+   
+}
+
+.cabecalho-secao {
+    width: 100%;
+    display: flex;
+    gap: 4%;
+    color: #022179;
+    font-size: 15px;
+    align-items: center;
+   
+}
+
+.titulo {
+    width: 90%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.img_mensagem{
+    width: 40px;
 }
